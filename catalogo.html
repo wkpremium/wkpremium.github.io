@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/marca/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/marca/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WKpremium">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="img/marca/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Coleção | WKpremium — Moda Feminina</title>
+  <meta name="description" content="Catálogo WKpremium: conjuntos, vestidos, alfaiataria, blusas, calças, saias e macacões. Compre pelo WhatsApp ou visite a loja na Feira Central de Ceilândia.">
+  <meta property="og:title" content="Coleção WKpremium">
+  <meta property="og:description" content="Conjuntos, vestidos, alfaiataria e muito mais. Atendimento pelo WhatsApp.">
+</head>
+<body data-pagina="catalogo">
+<main id="conteudo">
+  <section class="pagina-topo">
+    <div class="container">
+      <p class="trilha"><a href="index.html">Início</a> · Coleção</p>
+      <h1 id="titulo-catalogo">Coleção</h1>
+      <div class="ornamento"><span></span></div>
+    </div>
+  </section>
+
+  <div class="filtros">
+    <div class="container">
+      <form class="filtro-busca" id="form-filtro" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <label class="sr-only" for="filtro-texto">Pesquisar no catálogo</label>
+        <input id="filtro-texto" type="search" placeholder="Pesquisar peças, cores, estilos…" autocomplete="off">
+        <button type="button" id="limpar-texto">Limpar</button>
+      </form>
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+      <div class="chips subchips" id="subchips" role="group" aria-label="Tipo de conjunto" hidden></div>
+    </div>
+  </div>
+
+  <section class="container" style="padding-bottom:90px">
+    <div class="catalogo-info">
+      <span id="contagem" aria-live="polite"></span>
+      <label><span class="sr-only">Ordenar</span>
+        <select id="ordem">
+          <option value="padrao">Ordenar: Coleção</option>
+          <option value="destaques">Destaques primeiro</option>
+          <option value="az">Nome (A–Z)</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+        </select>
+      </label>
+    </div>
+    <div class="grade-produtos" id="grade-catalogo"></div>
+  </section>
+</main>
+  <script src="js/config.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/paginas.js"></script>
+</body>
+</html>
