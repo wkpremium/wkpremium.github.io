@@ -45,7 +45,7 @@ window.WK_CATALOGO = [
   /* ---------------------------- LOTE 1 ---------------------------- */
   {
     id: "conjunto-short-off-white-sobreposicao",
-    nome: "Conjunto Short com Sobreposição",
+    nome: "Conjunto Short",
     categoria: "conjuntos", filtros: ["conjunto-short"],
     descricao: "",
     fotos: ["lote1-01", "lote1-02"],
